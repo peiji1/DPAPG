@@ -1,0 +1,18 @@
+# Requirements for DPAPG Algorithm Demo
+# 
+# Core dependencies for running the DPAPG algorithm implementation
+
+# Deep Learning Framework
+torch>=1.13.0
+
+# Numerical Computing
+numpy>=1.21.5
+
+# Optional: For visualization and logging (if needed)
+# matplotlib>=3.5.0
+# tensorboard>=2.10.0
+
+# Note: PyTorch installation may vary based on your system
+# For CUDA support, install from: https://pytorch.org/get-started/locally/
+# Example: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
